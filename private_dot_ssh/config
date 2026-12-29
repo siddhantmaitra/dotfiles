@@ -10,7 +10,7 @@ Host ubhome01
     User sid
     IdentityFile ~/.ssh/id_local
 Host hetz-01
-	HostName 2a01:4f9:c012:b1aa::1
+	HostName 2a01:4f9:c012:ac28::1
 	User root
 	PreferredAuthentications publickey
 	IdentityFile ~/.ssh/hetz_sm
