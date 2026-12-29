@@ -3,14 +3,4 @@ Host *
 
 Host github.com
     User siddhantmaitra
-    IdentityFile ~/.ssh/archbox_gh
-    # IdentityFile ~/.ssh/id_wsl2_gh
-Host ubhome01 
-    HostName 192.168.29.124
-    User sid
-    IdentityFile ~/.ssh/id_local
-Host hetz-01
-	HostName 2a01:4f9:c012:ac28::1
-	User root
-	PreferredAuthentications publickey
-	IdentityFile ~/.ssh/hetz_sm
+    IdentityFile ~/.ssh/onyx_gh
